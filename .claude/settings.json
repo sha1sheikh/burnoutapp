@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc *)",
+      "Bash(npx expo *)",
+      "Bash(Remove-Item -Recurse -Force \"c:\\\\Users\\\\shawon.sheikh\\\\OneDrive - Accenture\\\\Documents\\\\burnoutapp-fresh\")"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\shawon.sheikh\\OneDrive - Accenture\\Documents\\burnoutapp-fresh"
+    ]
+  },
+  "enabledPlugins": {
+    "expo@claude-plugins-official": true
+  }
+}
